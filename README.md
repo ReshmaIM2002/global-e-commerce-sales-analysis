@@ -33,6 +33,3 @@ Source: [Kaggle – Global E-Commerce Sales and Customer Data](https://www.kaggl
 This project helped me understand sales trends, customer behavior, and business performance through Python data analysis.
 
 
-Aspiring Data Analyst
-
-Skills: Python | SQL | Excel | Power BI
